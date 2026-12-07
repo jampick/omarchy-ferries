@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "jampick.ferries",
   "name": "Ferries",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "jampick",
   "license": "MIT",
   "description": "Next ferry, the one after it, whether it is late, how many car spaces are left, where the boats are, terminal cameras and route alerts in the Omarchy bar. Washington State Ferries first, other systems drop in as providers.",
